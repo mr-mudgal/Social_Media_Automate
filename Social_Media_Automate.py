@@ -30,7 +30,11 @@ Please choose Social Media you want to Automate from your registered social medi
 
 def begin_this_social_media(sm_details):
 	if sm_details[0] == 'instagram':
-		instagram_automate(sm_details[1], sm_details[2], sl)
+		try:
+			return instagram_automate(sm_details[1], sm_details[2], sl, sys)
+
+		except IndexError:
+			print('Invalid input, Enter Only Numbers that are being displayed above.')
 	elif sm_details[0] == 'twitter':
 		print('Twitter script begins')
 
@@ -43,7 +47,11 @@ try:
 		user_details = get_user_details(full_name, app_key)
 
 		if user_details:
-			begin_this_social_media(get_social_media_to_automate(user_details['social_medias']))
+			response = begin_this_social_media(get_social_media_to_automate(user_details['social_medias']))
+			if response == 'go-to-main_menu':
+				get_social_media_to_automate(user_details['social_medias'])
+			else:
+				print(response)
 		else:
 			sys('clear')
 			print('User with such credentials does not exist!\nRetry with correct credentials.')
