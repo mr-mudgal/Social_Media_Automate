@@ -268,11 +268,7 @@ python main.py --dry-run --manifest storage/queues/sample_post.json
 3. **2FA Safety**: Perform initial session generation interactively with `--warmup` to safely verify one-time 2FA codes.
 
 ---
-
-## 👨‍💻 Author & Contributions
-
-* **Author**: [Rishabh Mudgal](https://github.com/mr-mudgal)
-* **LinkedIn**: [linkedin.com/in/mr-mudgal](https://linkedin.com/in/mr-mudgal)
-* **Email**: `work.mudgal@proton.me`
-
 *Contributions, issues, and feature requests are welcome! Feel free to open a PR or issue.*
+---
+<p align="center">Thank You</p>
+<pre align="center">⎬coded by⎨ ⌘‣ <a href="https://github.com/mr-mudgal" style="color: green; text-decoration: none">Mr. Mudgal</a> | <a href="https://linkedin.com/in/mr-mudgal" style="color: green; text-decoration: none">LinkedIn</a><br>Code with Intent;<br>Ship with Reliability.</pre>
